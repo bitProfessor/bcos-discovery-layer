@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "name": "RustChain",
+      "url": "https://github.com/Scottcjn/Rustchain",
+      "github": "Scottcjn/Rustchain",
+      "tier": "L1",
+      "latest_attested_sha": "a1b2c3d4",
+      "sbom_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_note": "Core infrastructure for RIP-PoA consensus."
+    },
+    {
+      "name": "BCOS-Node",
+      "url": "https://github.com/Scottcjn/BCOS-Node",
+      "github": "Scottcjn/BCOS-Node",
+      "tier": "L0",
+      "latest_attested_sha": "f5e6d7c8",
+      "sbom_hash": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce",
+      "review_note": "Primary discovery and attestation node."
+    }
+  ]
+}
